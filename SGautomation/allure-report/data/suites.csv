@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1482","Verify Login functionality with invalid Credentials","tests","2026-06-02","passed","2026-06-02","","test_login","",""
+"","2431","Verify Login functionality with invalid Credentials","tests","2026-06-02","passed","2026-06-02","","test_login_error","",""
+"","1438","Verify Login Logout functionality with valid Credentials","tests","2026-06-02","passed","2026-06-02","","test_login_logout","",""
+"","1069","Launch Chromium Browser and Validate the URL and Title","tests","2026-06-02","passed","2026-06-02","","test_launch","",""
